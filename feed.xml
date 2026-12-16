@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>片型 · TVCN</title>
+  <link href="https://formats.tvcn.org/"/>
+  <link rel="self" type="application/atom+xml" href="https://formats.tvcn.org/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://formats.tvcn.org/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>混合片型边界：3 分钟口播加纪录段落怎么不散</title>
+    <link href="https://formats.tvcn.org/article/article-hybrid-format/"/>
+    <id>https://formats.tvcn.org/article/article-hybrid-format/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>讲清 3 分钟混合片型怎么组织：口播负责观点、纪录段落负责证据，用 1 条主线、2 次转场和统一字幕约束。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：60 分钟直播播客视频化的 3 机位方案</title>
+    <link href="https://formats.tvcn.org/article/case-live-podcast-video/"/>
+    <id>https://formats.tvcn.org/article/case-live-podcast-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：把 60 分钟双人播客做成可直播视频，用 3 机位、2 路麦克风和 1 张切换表控制成本。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：90 秒体育集锦的 6 段节奏与素材管理</title>
+    <link href="https://formats.tvcn.org/article/case-sports-highlight/"/>
+    <id>https://formats.tvcn.org/article/case-sports-highlight/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：一场业余篮球赛剪成 90 秒集锦，按 6 段 15 秒组织，先记 12 个时间码再进剪辑。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：5 集×3 分钟教程系列的结构与交付</title>
+    <link href="https://formats.tvcn.org/article/case-tutorial-series/"/>
+    <id>https://formats.tvcn.org/article/case-tutorial-series/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：把 1 个软件操作拆成 5 集各 3 分钟的教程系列，每集只讲 1 个动作，统一片头、字幕、练习和交付表。</summary>
+  </entry>
+  <entry>
+    <title>品牌片：模板、拆解、企业结构</title>
+    <link href="https://formats.tvcn.org/article/deep-brand-film/"/>
+    <id>https://formats.tvcn.org/article/deep-brand-film/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>品牌片不是企业简介；一个卖点、一个人物和一个可记住的动作比十个部门更重要。</summary>
+  </entry>
+  <entry>
+    <title>课程视频：让观众学会，而不是看完</title>
+    <link href="https://formats.tvcn.org/article/deep-course-video/"/>
+    <id>https://formats.tvcn.org/article/deep-course-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>课程片不是把知识念完，是设计一次能力变化；目标可做、练习可做、验收可做，才算教会。</summary>
+  </entry>
+  <entry>
+    <title>纪录片：模板、拆解、伦理</title>
+    <link href="https://formats.tvcn.org/article/deep-documentary/"/>
+    <id>https://formats.tvcn.org/article/deep-documentary/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>纪录片不是把真实拍下来；模板、拆解和伦理决定你保留了谁的声音。</summary>
+  </entry>
+  <entry>
+    <title>美食桌面：模板、结构、拆解</title>
+    <link href="https://formats.tvcn.org/article/deep-food-tabletop/"/>
+    <id>https://formats.tvcn.org/article/deep-food-tabletop/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>美食片不是食物特写合集；桌面、声音和 30 秒动作顺序决定它好不好吃。</summary>
+  </entry>
+  <entry>
+    <title>MV：模板、结构、拆解</title>
+    <link href="https://formats.tvcn.org/article/deep-music-video/"/>
+    <id>https://formats.tvcn.org/article/deep-music-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>MV 不是把歌配画面；结构、表演和剪辑点要跟着音乐走，而不是跟着台词走。</summary>
+  </entry>
+  <entry>
+    <title>房产空间：把户型拍成动线</title>
+    <link href="https://formats.tvcn.org/article/deep-real-estate-video/"/>
+    <id>https://formats.tvcn.org/article/deep-real-estate-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>房产片不是扫房间，是让人看见一条生活动线：从进门到坐下，空间怎么被使用。</summary>
+  </entry>
+  <entry>
+    <title>短剧：模板、拆解、剧本</title>
+    <link href="https://formats.tvcn.org/article/deep-short-drama/"/>
+    <id>https://formats.tvcn.org/article/deep-short-drama/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>短剧不是把长片剪短；模板、拆解和剧本要围绕一个 30 秒钩子重新排。</summary>
+  </entry>
+  <entry>
+    <title>品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐</title>
+    <link href="https://formats.tvcn.org/article/format-brand-film-music-mix/"/>
+    <id>https://formats.tvcn.org/article/format-brand-film-music-mix/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>品牌片配乐先看 BPM 再谈情绪：30 秒成片按 120BPM 约 60 拍，每 2 拍 1 秒，把产品亮相当在第 1 拍、品牌标提升落在最后 4 拍，音乐才不抢画面。</summary>
+  </entry>
+  <entry>
+    <title>品牌片证据链：把 1 句主张配齐 3 层可见证据</title>
+    <link href="https://formats.tvcn.org/article/format-brand-film-proof/"/>
+    <id>https://formats.tvcn.org/article/format-brand-film-proof/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>品牌片里每句主张都要有 3 层证据：使用动作、可比较细节、第三方可核对结果；片长 60 秒按 30–20–10 秒分配，不靠形容词。</summary>
+  </entry>
+  <entry>
+    <title>课程切片：6 分钟 1 节课的 4 段结构</title>
+    <link href="https://formats.tvcn.org/article/format-course-lesson-6min/"/>
+    <id>https://formats.tvcn.org/article/format-course-lesson-6min/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>6 分钟课程片按 4 段剪：30 秒问题、90 秒概念、180 秒演示、60 秒练习与总结，每段只讲 1 个知识点，结尾给 1 个可动手任务。</summary>
+  </entry>
+  <entry>
+    <title>白板讲解片：40 秒讲清一个概念的 4 笔顺序</title>
+    <link href="https://formats.tvcn.org/article/format-explainer-whiteboard/"/>
+    <id>https://formats.tvcn.org/article/format-explainer-whiteboard/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>白板讲解不是边画边讲：先写 1 个问题，再按 4 笔画完 3 个图形，旁白控制在 120 字以内，观众 40 秒后能复述因果。</summary>
+  </entry>
+  <entry>
+    <title>活动直播加精剪：2 机位 30 分钟素材怎么分两版交付</title>
+    <link href="https://formats.tvcn.org/article/format-hybrid-event-2cam/"/>
+    <id>https://formats.tvcn.org/article/format-hybrid-event-2cam/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>一场活动同时要直播流和 90 秒精剪：直播用 2 机位固定切换保稳，精剪从同一份带时码素材里选 5 个时刻，先保直播再谈花活。</summary>
+  </entry>
+  <entry>
+    <title>双机访谈怎么不跳轴：2 台机位 + 1 条视线规则</title>
+    <link href="https://formats.tvcn.org/article/format-interview-2cam-rule/"/>
+    <id>https://formats.tvcn.org/article/format-interview-2cam-rule/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>双机访谈防跳轴：主机位正面 30 度、副机位侧面 60 度，2 台相机永远放视线同侧，剪辑只用 1 个机位切点规则。</summary>
+  </entry>
+  <entry>
+    <title>5 分钟微纪录：1 个人物、2 个地点、3 个时间点的结构表</title>
+    <link href="https://formats.tvcn.org/article/format-mini-doc-5min/"/>
+    <id>https://formats.tvcn.org/article/format-mini-doc-5min/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>5 分钟微纪录用 1 个人物串起 2 个地点和 3 个时间点：开场 30 秒给当下困境，中段 3 个时间点各 70 秒，结尾 60 秒回到开场地点。</summary>
+  </entry>
+  <entry>
+    <title>新闻短视频 90 秒：1 个事实链的 4 段写法</title>
+    <link href="https://formats.tvcn.org/article/format-news-video-90/"/>
+    <id>https://formats.tvcn.org/article/format-news-video-90/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>90 秒新闻短视频只报 1 个事实链：15 秒结论、35 秒现场证据、25 秒第二信源、15 秒已知与未知；每条信息标来源与日期，不配煽情音乐。</summary>
+  </entry>
+  <entry>
+    <title>播客录影视频切片：3 机位 90 秒高光怎么截</title>
+    <link href="https://formats.tvcn.org/article/format-podcast-video-clip/"/>
+    <id>https://formats.tvcn.org/article/format-podcast-video-clip/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>把 60 分钟播客录影压成 90 秒竖版高光：先定 1 个观点，再从 3 机位里选 4 段发言，按 6 秒钩子加 84 秒论证加 0 秒废话收口。</summary>
+  </entry>
+  <entry>
+    <title>教程片 3 步法：把“会做”拍成“跟着能做成”</title>
+    <link href="https://formats.tvcn.org/article/format-tutorial-3step/"/>
+    <id>https://formats.tvcn.org/article/format-tutorial-3step/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教程片按 3 步拆动作：第 1 步给成品和材料，第 2 步全程近景只讲 1 个难点，第 3 步回放结果并标出常见错法，总长控制在 3 分钟。</summary>
+  </entry>
+  <entry>
+    <title>竖屏短剧卡点：每集 90 秒里 3 个必须出现的钩子</title>
+    <link href="https://formats.tvcn.org/article/format-vertical-cliffhanger/"/>
+    <id>https://formats.tvcn.org/article/format-vertical-cliffhanger/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>竖屏短剧每集 90 秒按 0–5 秒、40–45 秒、85–90 秒放 3 个钩子：开场抛问题、中段翻一次信息、结尾留未完成动作，不靠旁白解释。</summary>
+  </entry>
+  <entry>
+    <title>美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排</title>
+    <link href="https://formats.tvcn.org/article/format-vlog-food-shotlist/"/>
+    <id>https://formats.tvcn.org/article/format-vlog-food-shotlist/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>拍 1 道菜按 8 个镜头排：食材全景、备菜特写、下锅动作、声音特写、火候变化、装盘俯拍、人物试吃、环境收尾，每个镜头 4–6 秒，不乱拍空镜。</summary>
+  </entry>
+  <entry>
+    <title>Vlog 转折设计：3 分钟日常里放 1 个真实变化</title>
+    <link href="https://formats.tvcn.org/article/format-vlog-story-turn/"/>
+    <id>https://formats.tvcn.org/article/format-vlog-story-turn/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>3 分钟 Vlog 不靠流水账：开场 20 秒给期待，第 90 秒放 1 个真实变化，结尾 30 秒回应开头，全片只用 1 条时间线。</summary>
+  </entry>
+  <entry>
+    <title>婚礼仪式 3 机位：10 分钟流程不丢关键瞬间</title>
+    <link href="https://formats.tvcn.org/article/format-wedding-ceremony-3cam/"/>
+    <id>https://formats.tvcn.org/article/format-wedding-ceremony-3cam/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>婚礼仪式 3 机位分工明确：A 机正面中景拍新人全程不关机，B 机侧面近景拍交换戒指与誓言，C 机游机拍父母与观众反应，关键 3 个瞬间提前标位。</summary>
+  </entry>
+  <entry>
+    <title>7 天选片型并拍第一条片学习路径</title>
+    <link href="https://formats.tvcn.org/article/path-first-format/"/>
+    <id>https://formats.tvcn.org/article/path-first-format/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 7 天从 3 个候选片型里选定 1 个，做完 1 条 60 秒成片：第 1 天选片型、第 2–3 天写结构、第 4–5 天拍、第 6–7 天剪和交付。</summary>
+  </entry>
+  <entry>
+    <title>直播流程单模板：60 分钟 12 段逐段检查</title>
+    <link href="https://formats.tvcn.org/article/template-live-run-sheet/"/>
+    <id>https://formats.tvcn.org/article/template-live-run-sheet/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给 60 分钟直播用的流程单：把节目拆成 12 段各 5 分钟，逐段填画面、声音、字幕和下播检查。</summary>
+  </entry>
+  <entry>
+    <title>系列片圣经模板：5 集统一设定与交付表</title>
+    <link href="https://formats.tvcn.org/article/template-series-bible/"/>
+    <id>https://formats.tvcn.org/article/template-series-bible/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给 5 集系列短片用的圣经模板：1 页写清统一片头、角色、字幕、时长和每集交付物，避免 5 集越做越散。</summary>
+  </entry>
+  <entry>
+    <title>Vlog 拍摄清单模板：1 天 8 镜随手拍</title>
+    <link href="https://formats.tvcn.org/article/template-vlog-shot-list/"/>
+    <id>https://formats.tvcn.org/article/template-vlog-shot-list/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给单人 Vlog 用的 1 页拍摄清单：1 天拍 8 个镜头、每镜不超过 2 条、总素材 30 分钟内，收工前核对清单。</summary>
+  </entry>
+  <entry>
+    <title>品牌片拉片：90 秒怎么建立世界</title>
+    <link href="https://formats.tvcn.org/article/brand-film-breakdown/"/>
+    <id>https://formats.tvcn.org/article/brand-film-breakdown/</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <summary>按 90 秒品牌片的通用结构，拆 9 个时间码：世界、人物、欲望、阻碍、转向、行动、落点、一句话、停留。</summary>
+  </entry>
+</feed>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Formats · TVCN</title>
+  <link href="https://formats.tvcn.org/en/"/>
+  <link rel="self" type="application/atom+xml" href="https://formats.tvcn.org/en/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://formats.tvcn.org/en/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent</title>
+    <link href="https://formats.tvcn.org/en/article/article-hybrid-format/"/>
+    <id>https://formats.tvcn.org/en/article/article-hybrid-format/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>How to structure a 3-minute hybrid: talking head carries the argument, documentary segments carry evidence, tied by one spine, two transitions and one caption style.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: a 3-camera setup for a 60-minute live podcast video</title>
+    <link href="https://formats.tvcn.org/en/article/case-live-podcast-video/"/>
+    <id>https://formats.tvcn.org/en/article/case-live-podcast-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: turning a 60-minute two-host podcast into a live video with three cameras, two mic channels and one switch sheet to control cost.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight</title>
+    <link href="https://formats.tvcn.org/en/article/case-sports-highlight/"/>
+    <id>https://formats.tvcn.org/en/article/case-sports-highlight/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: cutting an amateur basketball game into a 90-second highlight in six 15-second parts, logging 12 timecodes before editing.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series</title>
+    <link href="https://formats.tvcn.org/en/article/case-tutorial-series/"/>
+    <id>https://formats.tvcn.org/en/article/case-tutorial-series/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: split one software workflow into five 3-minute tutorial episodes, each teaching one action with a shared open, subtitles, exercise and delivery sheet.</summary>
+  </entry>
+  <entry>
+    <title>Brand film: template, breakdown, corporate structure</title>
+    <link href="https://formats.tvcn.org/en/article/deep-brand-film/"/>
+    <id>https://formats.tvcn.org/en/article/deep-brand-film/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments.</summary>
+  </entry>
+  <entry>
+    <title>Course Video: Make Them Learn, Not Just Finish</title>
+    <link href="https://formats.tvcn.org/en/article/deep-course-video/"/>
+    <id>https://formats.tvcn.org/en/article/deep-course-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.</summary>
+  </entry>
+  <entry>
+    <title>Documentary: template, breakdown, ethics</title>
+    <link href="https://formats.tvcn.org/en/article/deep-documentary/"/>
+    <id>https://formats.tvcn.org/en/article/deep-documentary/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Documentary is not capturing reality; template, breakdown and ethics decide whose voice remains.</summary>
+  </entry>
+  <entry>
+    <title>Food tabletop: template, structure, breakdown</title>
+    <link href="https://formats.tvcn.org/en/article/deep-food-tabletop/"/>
+    <id>https://formats.tvcn.org/en/article/deep-food-tabletop/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite.</summary>
+  </entry>
+  <entry>
+    <title>Music video: template, structure, breakdown</title>
+    <link href="https://formats.tvcn.org/en/article/deep-music-video/"/>
+    <id>https://formats.tvcn.org/en/article/deep-music-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A music video is not images over a song; structure, performance and cuts follow the music, not dialogue.</summary>
+  </entry>
+  <entry>
+    <title>Real Estate Video: Turn a Floor Plan into a Route</title>
+    <link href="https://formats.tvcn.org/en/article/deep-real-estate-video/"/>
+    <id>https://formats.tvcn.org/en/article/deep-real-estate-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.</summary>
+  </entry>
+  <entry>
+    <title>Short drama: template, breakdown, script</title>
+    <link href="https://formats.tvcn.org/en/article/deep-short-drama/"/>
+    <id>https://formats.tvcn.org/en/article/deep-short-drama/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Short drama is not a shortened feature; template, breakdown and script are rebuilt around a 30-second hook.</summary>
+  </entry>
+  <entry>
+    <title>Brand film music selection: aligning 30 seconds of shots to the beat</title>
+    <link href="https://formats.tvcn.org/en/article/format-brand-film-music-mix/"/>
+    <id>https://formats.tvcn.org/en/article/format-brand-film-music-mix/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Choose brand-film music from BPM before mood: a 30-second cut at 120BPM has about 60 beats, two beats per second, so place the product reveal on beat one and the logo lockup in the last four beats.</summary>
+  </entry>
+  <entry>
+    <title>Brand film proof chain: three visible layers of evidence behind one claim</title>
+    <link href="https://formats.tvcn.org/en/article/format-brand-film-proof/"/>
+    <id>https://formats.tvcn.org/en/article/format-brand-film-proof/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Every claim in a brand film needs three layers of visible proof: use in action, comparable detail and a third-party checkable result; a 60-second film splits 30-20-10 seconds without adjectives.</summary>
+  </entry>
+  <entry>
+    <title>Course lessons: a four-part structure for six-minute lessons</title>
+    <link href="https://formats.tvcn.org/en/article/format-course-lesson-6min/"/>
+    <id>https://formats.tvcn.org/en/article/format-course-lesson-6min/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A six-minute course lesson uses four parts: 30 seconds on the problem, 90 on the concept, 180 on demonstration and 60 on practice and recap, one idea per part and one hands-on task at the end.</summary>
+  </entry>
+  <entry>
+    <title>Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds</title>
+    <link href="https://formats.tvcn.org/en/article/format-explainer-whiteboard/"/>
+    <id>https://formats.tvcn.org/en/article/format-explainer-whiteboard/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A whiteboard explainer is not improvised drawing: state one question, draw three shapes in four strokes, keep narration under 120 characters and make the cause visible in 40 seconds.</summary>
+  </entry>
+  <entry>
+    <title>Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables</title>
+    <link href="https://formats.tvcn.org/en/article/format-hybrid-event-2cam/"/>
+    <id>https://formats.tvcn.org/en/article/format-hybrid-event-2cam/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>One event often needs a live stream and a 90-second recap: keep the stream stable with two locked cameras, then cut five moments from the same timecoded footage, protecting the live feed before any creative camera moves.</summary>
+  </entry>
+  <entry>
+    <title>Two-camera interviews without crossing the line: two angles and one eyeline rule</title>
+    <link href="https://formats.tvcn.org/en/article/format-interview-2cam-rule/"/>
+    <id>https://formats.tvcn.org/en/article/format-interview-2cam-rule/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Keep a two-camera interview from crossing the line: place the main camera 30 degrees off-axis and the second at 60 degrees, both on the same side of the subject&apos;s eyeline, and cut by one simple rule.</summary>
+  </entry>
+  <entry>
+    <title>Five-minute mini documentary: one character, two locations, three time points</title>
+    <link href="https://formats.tvcn.org/en/article/format-mini-doc-5min/"/>
+    <id>https://formats.tvcn.org/en/article/format-mini-doc-5min/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Structure a five-minute mini documentary around one character, two locations and three time points: a 30-second present-tense problem, three 70-second time beats and a 60-second return to the opening place.</summary>
+  </entry>
+  <entry>
+    <title>Ninety-second news video: four segments for one fact chain</title>
+    <link href="https://formats.tvcn.org/en/article/format-news-video-90/"/>
+    <id>https://formats.tvcn.org/en/article/format-news-video-90/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A 90-second news video reports one chain of facts: 15 seconds on the finding, 35 on on-scene evidence, 25 on a second source and 15 on what is known and unknown, each item dated and sourced without emotional music.</summary>
+  </entry>
+  <entry>
+    <title>Podcast video clips: cutting a 90-second highlight from three cameras</title>
+    <link href="https://formats.tvcn.org/en/article/format-podcast-video-clip/"/>
+    <id>https://formats.tvcn.org/en/article/format-podcast-video-clip/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Turn a 60-minute recorded podcast into a 90-second vertical highlight: lock one claim, pick four passages across three cameras, and cut a six-second hook plus 84 seconds of proof.</summary>
+  </entry>
+  <entry>
+    <title>Three-step tutorial video: turning know-how into a viewer can follow and finish</title>
+    <link href="https://formats.tvcn.org/en/article/format-tutorial-3step/"/>
+    <id>https://formats.tvcn.org/en/article/format-tutorial-3step/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A tutorial teaches in three steps: show the finished result and materials, demonstrate one hard part in close-up, then replay the result and mark the common mistake, within three minutes.</summary>
+  </entry>
+  <entry>
+    <title>Vertical drama beat sheet: three hooks that must land in every 90-second episode</title>
+    <link href="https://formats.tvcn.org/en/article/format-vertical-cliffhanger/"/>
+    <id>https://formats.tvcn.org/en/article/format-vertical-cliffhanger/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A 90-second vertical episode places hooks at 0-5, 40-45 and 85-90 seconds: open on a question, turn one piece of information midway and end on an unfinished action, never on narration.</summary>
+  </entry>
+  <entry>
+    <title>Food vlog shot list: eight must-shoot shots for one dish</title>
+    <link href="https://formats.tvcn.org/en/article/format-vlog-food-shotlist/"/>
+    <id>https://formats.tvcn.org/en/article/format-vlog-food-shotlist/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Shoot eight shots for one dish: ingredient wide, prep close-up, into-the-pan action, sound close-up, cooking change, plating top-down, tasting reaction and scene closer, four to six seconds each instead of random B-roll.</summary>
+  </entry>
+  <entry>
+    <title>Vlog turn design: one real change inside three minutes of daily life</title>
+    <link href="https://formats.tvcn.org/en/article/format-vlog-story-turn/"/>
+    <id>https://formats.tvcn.org/en/article/format-vlog-story-turn/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A three-minute vlog avoids a diary list: open with a 20-second expectation, place one real change at second 90, answer the opening in the last 30 seconds and keep a single timeline.</summary>
+  </entry>
+  <entry>
+    <title>Wedding ceremony three-camera plan: covering ten minutes without missing key moments</title>
+    <link href="https://formats.tvcn.org/en/article/format-wedding-ceremony-3cam/"/>
+    <id>https://formats.tvcn.org/en/article/format-wedding-ceremony-3cam/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A three-camera wedding ceremony assigns clear roles: camera A holds a frontal medium of the couple throughout, B shoots side close-ups of rings and vows, C roams for parents and guests, with three key moments pre-positioned.</summary>
+  </entry>
+  <entry>
+    <title>7-day path to choose a format and shoot your first film</title>
+    <link href="https://formats.tvcn.org/en/article/path-first-format/"/>
+    <id>https://formats.tvcn.org/en/article/path-first-format/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A seven-day route to pick one of three candidate formats and finish a 60-second film: day 1 choose, days 2-3 structure, days 4-5 shoot, days 6-7 edit and deliver.</summary>
+  </entry>
+  <entry>
+    <title>Live run sheet template: 12 segments across 60 minutes</title>
+    <link href="https://formats.tvcn.org/en/article/template-live-run-sheet/"/>
+    <id>https://formats.tvcn.org/en/article/template-live-run-sheet/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A run sheet for a 60-minute live show: split into 12 five-minute segments, logging picture, audio, captions and off-air checks for each.</summary>
+  </entry>
+  <entry>
+    <title>Series bible template: shared rules and delivery sheet for 5 episodes</title>
+    <link href="https://formats.tvcn.org/en/article/template-series-bible/"/>
+    <id>https://formats.tvcn.org/en/article/template-series-bible/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A one-page series bible for five short episodes: shared open, characters, captions, runtime and delivery items so the episodes do not drift apart.</summary>
+  </entry>
+  <entry>
+    <title>Vlog shot list template: 8 shots for a one-day shoot</title>
+    <link href="https://formats.tvcn.org/en/article/template-vlog-shot-list/"/>
+    <id>https://formats.tvcn.org/en/article/template-vlog-shot-list/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A one-page solo Vlog shot list: 8 shots in one day, at most 2 takes each, under 30 minutes of footage, checked before wrapping.</summary>
+  </entry>
+  <entry>
+    <title>Brand Film Breakdown: Build a World in Ninety Seconds</title>
+    <link href="https://formats.tvcn.org/en/article/brand-film-breakdown/"/>
+    <id>https://formats.tvcn.org/en/article/brand-film-breakdown/</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <summary>A nine-beat breakdown of a ninety-second brand film: world, character, want, obstacle, turn, action, resolve, line, hold.</summary>
+  </entry>
+</feed>
