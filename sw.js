@@ -1,4 +1,4 @@
-const CACHE = "tvcn-shell-formats-e7f79b6121b0";
+const CACHE = "tvcn-shell-formats-e8b6dd79d815";
 const SHELL = [
   "./",
   "./offline.html",
